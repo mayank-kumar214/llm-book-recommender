@@ -1,12 +1,3 @@
----
-title: Sentiment Book Recommender
-emoji: 📚
-colorFrom: green
-colorTo: blue
-sdk: docker
-app_port: 7860
----
-
 # 📚 Sentiment Book Recommender
 
 An AI-powered book recommendation system that uses hybrid semantic search and emotion analysis to find the perfect book based on natural language descriptions. Built with LangChain, ChromaDB, and HuggingFace embeddings, served via a FastAPI backend, and deployed on Hugging Face Spaces.
