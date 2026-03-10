@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy
+langchain-community
+langchain-chroma
+langchain-huggingface
+langchain-text-splitters
+scikit-learn
+chromadb
+sentence-transformers

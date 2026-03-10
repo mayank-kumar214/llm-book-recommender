@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.idea/
+.env
+
+*.pyc
+*.pyo
+
+vector_db/
+
+books_cleaned.csv
+books_with_categories.csv
+
+assets/demo.mp4

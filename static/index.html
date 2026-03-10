@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes"
+    />
+    <title>Book Recommender</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <button
+      id="theme-toggle"
+      class="theme-toggle"
+      aria-label="Toggle dark mode"
+    >
+      <span class="toggle-icon">🌙</span>
+    </button>
+
+    <div class="container">
+      <div class="hero">
+        <h1>📚 <span class="accent">Sentiment</span> Book Recommender</h1>
+        <p>
+          Describe the kind of book you're in the mood for and let us find the
+          perfect match for you.
+        </p>
+      </div>
+
+      <div class="search-row">
+        <div class="form-group">
+          <label for="query">What kind of book are you looking for?</label>
+          <input
+            type="text"
+            id="query"
+            placeholder="e.g. A gripping war novel about sacrifice and hope…"
+            autocomplete="off"
+          />
+        </div>
+
+        <div class="filters-row">
+          <div class="form-group">
+            <label for="category">📂 Category</label>
+            <select id="category">
+              <option value="All">All</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="tone">🎭 Emotional Tone</label>
+            <select id="tone">
+              <option value="All">All</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="search-button-row">
+        <button id="search-btn" class="btn btn-primary">🔍 Search</button>
+        <button id="clear-btn" class="btn btn-clear">🗑️ Clear</button>
+      </div>
+
+      <div class="examples-section">
+        <p class="examples-label">💡 Try one of these</p>
+        <div class="examples-grid">
+          <button
+            class="example-btn"
+            data-query="A mystery thriller set in a small town with dark secrets"
+            data-category="All"
+            data-tone="Suspenseful"
+          >
+            A mystery thriller set in a small town with dark secrets
+          </button>
+          <button
+            class="example-btn"
+            data-query="An uplifting story about friendship and adventure"
+            data-category="All"
+            data-tone="Happy"
+          >
+            An uplifting story about friendship and adventure
+          </button>
+          <button
+            class="example-btn"
+            data-query="A heartbreaking romance during wartime"
+            data-category="All"
+            data-tone="Sad"
+          >
+            A heartbreaking romance during wartime
+          </button>
+        </div>
+      </div>
+
+      <div class="recommend-divider"></div>
+
+      <h3 class="section-title">📖 Recommendations</h3>
+
+      <div id="recommend-section">
+        <p class="empty-msg">
+          🔍 Enter a description above to get personalised recommendations.
+        </p>
+      </div>
+
+      <p class="footer">
+        Built with LangChain · ChromaDB · HuggingFace · FastAPI
+      </p>
+    </div>
+
+    <script src="/static/script.js"></script>
+  </body>
+</html>
